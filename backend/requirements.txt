@@ -8,5 +8,6 @@ pyarrow
 tables
 requests
 pytest
+pytest-bdd
 httpx
 jupyter
